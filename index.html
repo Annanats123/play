@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="el"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Morphoses</title>
+<style>
+html,body{margin:0;height:100%;background:#fff;color:#1f1a3d;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+.msg{max-width:30em;margin:18vh auto 0;padding:0 20px;text-align:center}
+.msg b{display:block;font-size:20px;margin-bottom:6px}
+</style></head><body>
+<script>
+// Morphoses game links that open for everyone: signed in to Morphoses, to other Gmail accounts (one or several), or not signed in.
+// The game loads inside a frame with no Google cookies ("credentialless"), so Google never rewrites the link to
+// script.google.com/macros/u/1/..., the page that shows «Δυστυχώς, δεν είναι δυνατό το άνοιγμα του αρχείου».
+// Use: https://annanats123.github.io/play/?g=<game>&<the game's own parameters, e.g. mode=demo or room=1234>
+(function () {
+  var G = {"6435":["AKfycbxHHEhMmMemhm7-Td1Tn6OTzJujDX43DegJT3tip3SbOOs8Plt1-veUOMyHqbMa_lI","Κρυμμένες Λέξεις"],
+    "6434":["AKfycbxAcykZtrevCR2Gu-dDjZa93EYJPmHVNpY3P_Dfb5KhKPxWIhN5bwvuBv10cydcJnfT","Επιχείρηση Μοναχικός Λύκος"],
+    "6433":["AKfycbz4R_fwKPaKyZ4hrRVTAB9LKYYhhiBJ6CdG_ciYlbTxDNS2Zj0mZELdtDJNXZKgUOrD","Glitch στην κλήση!"],
+    "1395":["AKfycbxbP8hcbwRaz8dI1UbEPAYlRVk6Mw2CJwZAH76qL1y0maIMlctPfc5wmHQLuBaDbUas3w","Τι κρύβει το «οκ 👍»;"],
+    "1328":["AKfycbwobf5dPoVyk4oFdwMBCwl8iLcbl0wgoAzfK5vA5pOZLQX0Y1_wFwdhqZnt3sDt83qJzA","Ο θεραπευτής Γκραν-Ντου"],
+    "1387":["AKfycbzMNIcF2FalNZqRXfcP3RyTw0YP9EhziCqimR5t5d6ia1QZMG4mlXwuXhkHeZjPQ0PhOw","Βρες τη σειρά!"],
+    "1529":["AKfycbywp7ljKjE8qeGalMnMG8CvnqeeoUhZs2_rmFaZqfFrmy8aJS4HNQHIitBCL1KgLl7G","Αλλαγή Σχεδίου!"],
+    "6437":["AKfycbzo7Wz6mAerGuEy7OhYO-gatnwR28SpWC09csg7CwgtX0ZbP1jAQG09_4Jme_3mwur4","Φτιάξε το sand-witch"],
+    "3151":["AKfycbysqaKSs6CBMovKiBkmSGh4FeBexzge-VDmdbrDCPzFvrSzLWQ43avV63tcRW5h9_zLNw","Ακαδημία Τεράτων!"],
+    "4061":["AKfycbye0J5YzqPCb1iVsSo-ipRxdEKu3hjJIF7vStJnkn10PQ4ShaLvap-Jkie5CTiAQMOQ","Ποιος έσβησε το final cut;"],
+    "6428":["AKfycbwbV2xd4yAf0HHhUfdKZb6xCAAhYDxLHcdOSAC70yBqQCUTdPozNIruCUDWYv_Mv81u","Απενεργοποίησε τη βόμβα!"],
+    "6430":["AKfycbzWvZxG1hjKPHuAJxaC2d-_xhmx7FItIvBD3k9sefYBw5YLZG-wupaC3JqtIjdsrg_q","What the Hack"],
+    "6431":["AKfycbxWyk9MVqPjftOf6rizeRNatJgP5c0-lfyCYa-0FlxnqmQIpld26XjrmQWCjDMLrKBk","Η Ορχήστρα των Τερατακίων!"],
+    "6432":["AKfycbzaCjcW8vKh6UfxZ42eVYdhnGYcHPu1L4KOAIJPT8V_sCzBl2o5TRPqRC6ucraPyaHWSg","Γλιτσάκια"],
+    "841":["AKfycbx2a4ZVNuhs1JMQlgC2Nyeh5BTcG7qgoHzOOMT8RVDgjdwLpar5gLREJbiKUXpmxmUu9Q","Escape Room Αίθουσα Συναυλιών"],
+    "6090":["AKfycbwY6BRULthXTXzBIRtbo9Aleofc0B7KhgboxgEl1DorCVjakqlVuJRhCyW6JuRBYLU","Κωδικός Κόκκινος στον Πύργο Ελέγχου"],
+    "launch-night":["AKfycbx7nQhP4KFQYzyD2qXpK5eApbfnfcEdPaAbNhzNSCJWe8FCQ-ujmEqrlqPG6FlNbFZu","Launch Night"],
+    "zari":["AKfycbzlyi0TiGs3oeQrIxAp24vNMplcrZouOrDrfU3bDdWtL7RBabg9mHyI9DD-4_GaPhCROg","ZARI dice"],
+    "6441":["AKfycbwct0zuNKqtOnlPj3sdHmcD6D_D2527m8-DE7JHJCW7tVnNO5WKX-g4KA-u9bgTiG93","Ξενοδοχείο Μυστήριο: Ποιος ήρωας κρύβεται εδώ;"],
+    "6507":["AKfycbxLuBYbgAD-TWIVpTjrVTiJgXx-CSi1N6XUY29I8zbSd_s3Dy4tuKYQQAvIv7NiaGU","Panic Room: Ο Dr. Tint κλείδωσε το Αρχηγείο!"],
+    "6508":["AKfycbxGId1XVExKXh0IJXX_ciq9KkgElwbTJyaoEuigPKDbqSpL4rwX0B96luCduh7y7tO3lA","SOS Μπιπ-Μπουπ! Οι εξωγήινοι που μιλούν με γραφήματα"],
+    "1623":["AKfycbzsZTvHc_oPo4Kb5d_XRi67zO2ZzCvrEJ9YC6r5bj-Y2lOhfwhBAHGH4if6f4_q1uCswA","Σιωπή… Γυρίζουμε! Η παντομίμα των συναισθημάτων"],
+    "6538":["AKfycbxIk_527Z7dYl7Wzqh3eSdCdNF3tLk-1-st9yjVWgvGOT_8XWmYfeZsLutXhYH_XNLV","Ο Φλογάκης φτερνίζεται φωτιά! Σώστε το πάρτι του δράκου"],
+    "1397":["AKfycbywR4uOdQiK60rPESpryGTh6bvaBCHEaE5H25PDRulPFpOO4tJu1AkjDfOiMfvfh_DQ","Βρες το συναίσθημα: Άνθρωποι vs AI"],
+    "5365":["AKfycbzdtq9gmr7BN9cRGTRzM_UrRDEiB4nLgCVrgCL1bu4jRYFmpXnmAQLC7caXNEIs5ZRD","Κάθε γιορτή μοναδική!"],
+    "1352":["AKfycbwzuUkrF2umwDU1BSYy5w2KrM10k7j1IKKZAKHdsAMNYwJyrKrMoKxgw-q2Pa02IGLc","Ακούω και ζωγραφίζω"],
+    "super-voithoi":["AKfycbx9GvHXr-74AfOqgGRE3YqZmeDlJjZMEaqOG3V2voWmHMFmiJ_daxgmBcOMDgb8r53E","Σούπερ Βοηθοί: Σώστε τη γιορτή!"],
+    "bistro-vythou":["AKfycbwad7jAJo1CToak4cwgekrLYXs0ZOuexQsbkpnkCmUBvujntuPnRLdrEdVbk0fw4OiB","Μπιστρό του Βυθού"],
+    "4046":["AKfycbzY9H_HgaxkBlsqq_t49OIeLbqDpFZKFDQ8wDVQgQJlx6FRUZm2xCxTGWpaL-DkuLId","Βήματα προς την αυτοφροντίδα · Save Point"],
+    "3974":["AKfycbxnqmBp8ppMymtdEw6bBlZrr9FEYXKdZIC4liwxsOiW6iXr1kWz2JX3ShqZMynlViHD","LOOP: Το AI app σε κρίση!"],
+    "3976":["AKfycbwPd62IMBvPD58PPyvYIT_cwHqAPVlB6Bf2NI1Ns2ZktDgoWgphkGvg6noyJBOIWQ3gwg","10+1 Λειτουργίες · Το εργοστάσιο του ΔΑΙΔΑΛΟΥ"],
+    "3885":["AKfycby5KiE8j_hk4xvtJ6TTuTAn_2WZcH4d-tfIyNEqy6Dpaycdmm7_eW1j2fCxZtHYOmzd","Flip 2050: Η ΚΑΣΣΑΝΔΡΑ στέλνει μόνο κακά νέα!"],
+    "6090-host":["AKfycbydhiyWVQ7gp2k7IAE06lpicO6-w3K0UByxVy5j74o9hxAPt-IXq6kXe9UQnKz6wQk","Κωδικός Κόκκινος · Εκπαιδευτής"],
+    "goneis-138":["AKfycbyFrtDJTN3XxXFvdDkBWE18M79xrqigvPEzkkmAtMwu3eSdejlIphXMeYEPmhGe4QcUpA","Τι θα έλεγες εσύ; · What would you say?"]};
+  var q = new URLSearchParams(location.search), g = q.get('g'), game = g && G[g];
+  if (!game) {
+    document.title = 'Morphoses';
+    document.body.innerHTML = '<div class="msg"><b>Ο σύνδεσμος δεν είναι σωστός</b>Ζήτησε από τον εκπαιδευτή σου τον σύνδεσμο ξανά.<br><br><b>This link isn’t right</b>Ask your tutor for the link again.</div>';
+    return;
+  }
+  q.delete('g');
+  var rest = q.toString();
+  document.title = game[1];
+  var f = document.createElement('iframe');
+  f.setAttribute('credentialless', '');
+  f.credentialless = true;
+  f.title = game[1];
+  f.allow = 'autoplay; fullscreen; clipboard-write; clipboard-read; screen-wake-lock; web-share';
+  f.src = 'https://script.google.com/macros/s/' + game[0] + '/exec' + (rest ? '?' + rest : '') + location.hash;
+  document.body.appendChild(f);
+})();
+</script>
+<noscript><div class="msg"><b>Χρειάζεται JavaScript</b>Turn on JavaScript to play.</div></noscript>
+</body></html>
